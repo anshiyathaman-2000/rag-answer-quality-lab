@@ -1,0 +1,5 @@
+numpy
+scikit-learn
+pytest
+# optional, only for --generator claude:
+# anthropic

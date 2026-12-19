@@ -1,0 +1,45 @@
+{"id": "q01", "question": "How many PTO days do full-time employees accrue per month?", "gold_docs": ["pto_policy"], "answer_must_include": ["1.5"], "unanswerable": false}
+{"id": "q02", "question": "What is the maximum number of PTO days I can carry over?", "gold_docs": ["pto_policy"], "answer_must_include": ["5 days"], "unanswerable": false}
+{"id": "q03", "question": "How long is paid parental leave for a secondary caregiver?", "gold_docs": ["parental_leave"], "answer_must_include": ["8 weeks"], "unanswerable": false}
+{"id": "q04", "question": "After how many consecutive sick days is a doctor's note required?", "gold_docs": ["sick_leave"], "answer_must_include": ["3 consecutive"], "unanswerable": false}
+{"id": "q05", "question": "What is the daily meal allowance when traveling in Europe?", "gold_docs": ["expense_policy"], "answer_must_include": ["$95"], "unanswerable": false}
+{"id": "q06", "question": "Above what amount do expenses require a receipt?", "gold_docs": ["expense_policy"], "answer_must_include": ["$25"], "unanswerable": false}
+{"id": "q07", "question": "How far in advance must flights be booked?", "gold_docs": ["travel_policy"], "answer_must_include": ["14 days"], "unanswerable": false}
+{"id": "q08", "question": "What is the hotel cap per night in major cities?", "gold_docs": ["travel_policy"], "answer_must_include": ["$220"], "unanswerable": false}
+{"id": "q09", "question": "Which days are the in-office days for hybrid employees?", "gold_docs": ["remote_work"], "answer_must_include": ["tuesday", "wednesday", "thursday"], "unanswerable": false}
+{"id": "q10", "question": "How many days per year can I work from abroad?", "gold_docs": ["remote_work"], "answer_must_include": ["20 days"], "unanswerable": false}
+{"id": "q11", "question": "How long must passwords be?", "gold_docs": ["security_passwords"], "answer_must_include": ["14 characters"], "unanswerable": false}
+{"id": "q12", "question": "Which password manager does the company use?", "gold_docs": ["security_passwords"], "answer_must_include": ["vaultline"], "unanswerable": false}
+{"id": "q13", "question": "Within how long must a suspected security incident be reported?", "gold_docs": ["security_incident"], "answer_must_include": ["1 hour"], "unanswerable": false}
+{"id": "q14", "question": "How long does the T1 run on one charge?", "gold_docs": ["t1_spec"], "answer_must_include": ["90 minutes"], "unanswerable": false}
+{"id": "q15", "question": "How large a lawn can the T2 cover?", "gold_docs": ["t2_spec"], "answer_must_include": ["1200"], "unanswerable": false}
+{"id": "q16", "question": "How much does the T2 weigh?", "gold_docs": ["t2_spec"], "answer_must_include": ["11.5 kg"], "unanswerable": false}
+{"id": "q17", "question": "What is the maximum slope the T1 can handle?", "gold_docs": ["t1_spec"], "answer_must_include": ["20%"], "unanswerable": false}
+{"id": "q18", "question": "How long is the T2 warranty?", "gold_docs": ["warranty"], "answer_must_include": ["3-year"], "unanswerable": false}
+{"id": "q19", "question": "How many days do customers have to return a robot?", "gold_docs": ["returns"], "answer_must_include": ["30 days"], "unanswerable": false}
+{"id": "q20", "question": "What is the restocking fee for opened units?", "gold_docs": ["returns"], "answer_must_include": ["15%"], "unanswerable": false}
+{"id": "q21", "question": "Which Wi-Fi band is needed for over-the-air firmware updates?", "gold_docs": ["firmware"], "answer_must_include": ["2.4 ghz"], "unanswerable": false}
+{"id": "q22", "question": "What does a red LED blinking 3 times mean?", "gold_docs": ["troubleshooting"], "answer_must_include": ["blade jam"], "unanswerable": false}
+{"id": "q23", "question": "How long does it take to fully charge a T2?", "gold_docs": ["battery_care"], "answer_must_include": ["6 hours"], "unanswerable": false}
+{"id": "q24", "question": "Who founded Tessel Robotics?", "gold_docs": ["history"], "answer_must_include": ["mara ellison", "dev okafor"], "unanswerable": false}
+{"id": "q25", "question": "Who is the CFO?", "gold_docs": ["org"], "answer_must_include": ["priya raman"], "unanswerable": false}
+{"id": "q26", "question": "How often are performance reviews held?", "gold_docs": ["performance"], "answer_must_include": ["twice a year"], "unanswerable": false}
+{"id": "q27", "question": "Over how many years do stock options vest?", "gold_docs": ["equity"], "answer_must_include": ["4 years"], "unanswerable": false}
+{"id": "q28", "question": "What percentage of 401(k) contributions does the company match?", "gold_docs": ["benefits"], "answer_must_include": ["4%"], "unanswerable": false}
+{"id": "q29", "question": "How much is the annual learning budget?", "gold_docs": ["learning"], "answer_must_include": ["$2000"], "unanswerable": false}
+{"id": "q30", "question": "What is the Pro tier API rate limit?", "gold_docs": ["api_limits"], "answer_must_include": ["1000 requests"], "unanswerable": false}
+{"id": "q31", "question": "How long is robot telemetry stored?", "gold_docs": ["data_retention"], "answer_must_include": ["13 months"], "unanswerable": false}
+{"id": "q32", "question": "What is the first-response time for Enterprise support?", "gold_docs": ["support_sla"], "answer_must_include": ["1 hour"], "unanswerable": false}
+{"id": "q33", "question": "How much is the on-call stipend?", "gold_docs": ["oncall"], "answer_must_include": ["$400"], "unanswerable": false}
+{"id": "q34", "question": "How much more does the T2 cost than the T1?", "gold_docs": ["t1_spec", "t2_spec"], "answer_must_include": ["$600"], "unanswerable": false}
+{"id": "q35", "question": "Which robot is rated IP67 and how long does it run?", "gold_docs": ["t2_spec"], "answer_must_include": ["t2", "150 minutes"], "unanswerable": false}
+{"id": "q36", "question": "Who is the CEO and in what year was the company founded?", "gold_docs": ["org", "history"], "answer_must_include": ["mara ellison", "2019"], "unanswerable": false}
+{"id": "q37", "question": "How often is an engineer on call and how much do they get paid for it?", "gold_docs": ["oncall"], "answer_must_include": ["one week in every 6", "$400"], "unanswerable": false}
+{"id": "q38", "question": "How does first-response time for Free support compare to Pro?", "gold_docs": ["support_sla"], "answer_must_include": ["2 business days", "4 hours"], "unanswerable": false}
+{"id": "q39", "question": "Which incident severity level requires a response within 15 minutes?", "gold_docs": ["security_incident"], "answer_must_include": ["s1"], "unanswerable": false}
+{"id": "u01", "question": "What is the price of the Tessel T3?", "gold_docs": [], "answer_must_include": [], "unanswerable": true}
+{"id": "u02", "question": "What is the company's policy on pet insurance?", "gold_docs": [], "answer_must_include": [], "unanswerable": true}
+{"id": "u03", "question": "Who is the head of marketing?", "gold_docs": [], "answer_must_include": [], "unanswerable": true}
+{"id": "u04", "question": "What is the top speed of the T1?", "gold_docs": [], "answer_must_include": [], "unanswerable": true}
+{"id": "u05", "question": "How many vacation days do employees in Germany get?", "gold_docs": [], "answer_must_include": [], "unanswerable": true}
+{"id": "u06", "question": "What is the CEO's salary?", "gold_docs": [], "answer_must_include": [], "unanswerable": true}
